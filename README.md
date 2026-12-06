@@ -65,6 +65,26 @@ foreach ($file in @('config.json','tokenizer_config.json','vocab.txt','model.saf
 
 If you are comparing traditional models only, skip the checkpoint download and run `& $python -m src.evaluation --traditional-only`. Choose an installed traditional model in the dashboard. App inference uses local files. Load only model artifacts that you built or trust.
 
+## Application Screenshots
+
+### Positive prediction
+
+![Single-text dashboard with a Positive prediction and 75.6% model confidence](docs/images/single-text-positive.png)
+
+*TF-IDF logistic regression labels “I absolutely love this product!” as Positive with 75.6% model confidence.*
+
+### Negative prediction
+
+![Single-text dashboard with a Negative prediction and 71.3% model confidence](docs/images/single-text-negative.png)
+
+*The same model labels “This was a terrible experience.” as Negative with 71.3% model confidence.*
+
+### Model evaluation
+
+![Evaluation dashboard with metrics for four models and a confusion matrix for Bag of Words Naive Bayes](docs/images/evaluation-dashboard.png)
+
+*The Evaluation tab compares four models on 298 held-out reviews. The confusion matrix shows results for the selected Bag of Words Naive Bayes model.*
+
 ## Measured results
 
 2,000 selected source rows became 1,983 unique, consistently labelled sentences.
